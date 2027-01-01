@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "colavisual",
+  "version": "${version}",
+  "name": "Cola Visual",
+  "description": "Full visual client mod for Minecraft 1.21.11",
+  "authors": ["Cola"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.colavisual.ColaVisualMod"
+    ]
+  },
+  "mixins": [
+    "colavisual.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
